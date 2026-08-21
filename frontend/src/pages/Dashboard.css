@@ -1,16 +1,63 @@
-.dashboard {
-  min-height: 100vh;
-  padding: 3rem;
+.dashboard{
 
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 2rem;
+    max-width:1350px;
 
-  justify-items: center;
-  align-items: start;
+    margin:auto;
 
-  background: #0f172a;
+    padding:50px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+
+    gap:28px;
 }
-.changeTab:hover{
-  cursor: pointer;
+
+.changeTab{
+
+    grid-column:1/-1;
+
+    display:flex;
+
+    justify-content:flex-end;
+}
+
+.changeTab h2{
+
+    background:#4c1f1f;
+
+    color:#f4ece4;
+
+    border:1px solid #733737;
+
+    padding:13px 22px;
+
+    border-radius:10px;
+
+    font-size:.9rem;
+
+    letter-spacing:1px;
+
+    transition:.25s;
+}
+
+.changeTab h2:hover{
+
+    background:#612828;
+
+    transform:translateY(-2px);
+}
+.upload-tab{
+    background:#4b2020;
+    border:1px solid #713737;
+    border-radius:10px;
+    padding:12px 20px;
+    cursor:pointer;
+    transition:.25s;
+    user-select:none;
+}
+
+.upload-tab:hover{
+    background:#632727;
+    transform:translateY(-2px);
 }

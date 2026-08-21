@@ -1,51 +1,10 @@
-/* Reset */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+.app{
+    min-height:100vh;
 
-html,
-body,
-#root {
-  width: 100%;
-  min-height: 100vh;
-}
+    background:
+        radial-gradient(circle at top right,#42171755 0%,transparent 35%),
+        radial-gradient(circle at bottom left,#8d654011 0%,transparent 45%),
+        #111113;
 
-body {
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  background-color: #0f172a;
-  color: #f8fafc;
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button {
-  cursor: pointer;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-::selection {
-  background: #3b82f6;
-  color: white;
+    color:#ece7df;
 }

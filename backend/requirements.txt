@@ -4,3 +4,4 @@ psycopg
 dotenv
 boto3
 python-multipart
+python-jose[cryptography]

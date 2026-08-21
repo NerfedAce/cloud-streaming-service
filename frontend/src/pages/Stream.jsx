@@ -1,20 +1,20 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../Api.jsx";
 import "./Stream.css";
 
 function Stream() {
     const { id } = useParams();
     const navigate = useNavigate();
-    const API_URL = import.meta.env.VITE_API_URL;
+
     const [video, setVideo] = useState(null);
 
     useEffect(() => {
         const fetchVideo = async () => {
             try {
                 const response = await axios.get(
-                    `${API_URL}/api/video/${id}`
-                );
+    `${API_URL}/api/videos/${user}`
+);
 
                 setVideo(response.data);
             } catch (err) {
