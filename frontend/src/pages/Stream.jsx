@@ -12,7 +12,7 @@ function Stream() {
     useEffect(() => {
         const fetchVideo = async () => {
             try {
-                const response = await api.get(`/api/videos/${id}`);
+                const response = await api.get(`/api/video/${id}`);
 
                 setVideo(response.data);
             } catch (err) {
