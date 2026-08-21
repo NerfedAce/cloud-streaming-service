@@ -15,6 +15,10 @@ function Dashboard() {
                     "/api/videos"
                 );
 
+                console.log("RESPONSE:", response);
+                console.log("DATA:", response.data);
+                console.log("IS ARRAY:", Array.isArray(response.data));
+
                 setVideos(response.data);
 
             } catch (err) {
