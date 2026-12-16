@@ -12,7 +12,7 @@ function Dashboard() {
         const fetchVideos = async () => {
             try {
                 const response = await api.get(
-                    "/api/videos"
+                    "/api/video"
                 );
 
                 setVideos(response.data);
